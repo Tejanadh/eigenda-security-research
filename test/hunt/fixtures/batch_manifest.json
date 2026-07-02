@@ -1,0 +1,62 @@
+[
+  {
+    "blob_key": "58b0e70ab2b4d429625170399a8b226806e7ac47a969a21c0b7f96041fe223a8",
+    "reference_block_number": 25443008,
+    "batch_root": "60d6f3458816de3b500e57a589787a1b0b1be93b6d3a87a14c2ae2bd525361d4",
+    "batch_header_hash": "02899b2b1b5332d8208690f7da30ca5221f1c7865d1df96eabe4dbac090d3bf1",
+    "blob_index": 0,
+    "quorum_results": {
+      "0": 73,
+      "1": 62,
+      "2": 89
+    }
+  },
+  {
+    "blob_key": "a9cd1516ae840a2a2df587610ed68330161f3cb5b7fe83344fdefcddd2047edc",
+    "reference_block_number": 25443008,
+    "batch_root": "60d6f3458816de3b500e57a589787a1b0b1be93b6d3a87a14c2ae2bd525361d4",
+    "batch_header_hash": "02899b2b1b5332d8208690f7da30ca5221f1c7865d1df96eabe4dbac090d3bf1",
+    "blob_index": 1,
+    "quorum_results": {
+      "0": 99,
+      "1": 81,
+      "2": 89
+    }
+  },
+  {
+    "blob_key": "20a9d404654be85974c58f14ea56e55e7b97c5bc05feabc084e16b2d4c8c34e8",
+    "reference_block_number": 25443008,
+    "batch_root": "a25ceb44dd083fe0f4e291bc28d2ecd0a9e429b47cb549856c1dcac20735475e",
+    "batch_header_hash": "8bf101fa0e582866fddbedf62a6c36e7af4e108611989f91cdc3d61697d77734",
+    "blob_index": 0,
+    "quorum_results": {
+      "0": 99,
+      "1": 99,
+      "2": 89
+    }
+  },
+  {
+    "blob_key": "e248f25613320b45d364ac55263af03d3aa600f7fbb3566a6d368f3aa4b235af",
+    "reference_block_number": 25443008,
+    "batch_root": "a25ceb44dd083fe0f4e291bc28d2ecd0a9e429b47cb549856c1dcac20735475e",
+    "batch_header_hash": "8bf101fa0e582866fddbedf62a6c36e7af4e108611989f91cdc3d61697d77734",
+    "blob_index": 1,
+    "quorum_results": {
+      "0": 99,
+      "1": 99,
+      "2": 89
+    }
+  },
+  {
+    "blob_key": "1c49277c7ac97fb740f764c5f0633139fdd1e612a0c0ea6b35f821741561dedd",
+    "reference_block_number": 25443008,
+    "batch_root": "a25ceb44dd083fe0f4e291bc28d2ecd0a9e429b47cb549856c1dcac20735475e",
+    "batch_header_hash": "8bf101fa0e582866fddbedf62a6c36e7af4e108611989f91cdc3d61697d77734",
+    "blob_index": 2,
+    "quorum_results": {
+      "0": 99,
+      "1": 99,
+      "2": 89
+    }
+  }
+]

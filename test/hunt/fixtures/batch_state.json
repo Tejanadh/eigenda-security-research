@@ -1,0 +1,39 @@
+{
+  "batch_id": 153155,
+  "head_block": 25443030,
+  "block_stale_measure": 300,
+  "recent_batches": [
+    {
+      "blob_key": "5dd1270dec631d71dac4048cc585f2ed8c66c4672f0100ec5305014213665b30",
+      "batch_root": "e4cadb186f4cdbf98587fed061b77d40c7cf7e76db163fd76b8df364e11e2f8d",
+      "reference_block_number": 25443028,
+      "batch_header_hash": "5b4a10026afb04555d5bfa781abbd7e2d33a99b2328613b1afb927024d1fc770",
+      "blocks_behind_head": 2,
+      "within_stale_window": true
+    },
+    {
+      "blob_key": "9bce6bff803766e45db0d91b4d003927fbc66f61ce88b1d8dc62987b45b999d7",
+      "batch_root": "3235315ead5c18782d94c469b8e8df7ff39c8e1b7b4dd2b6fd52ddfedf0c978b",
+      "reference_block_number": 25443028,
+      "batch_header_hash": "2e2f39f3e352924c4670af9b87c87e49f05961391a80ca1ec04372732007b25b",
+      "blocks_behind_head": 2,
+      "within_stale_window": true
+    },
+    {
+      "blob_key": "05cebb87d9f16cd081e186c7d4e68c6772becfa48c9c40dd551a5083f7117018",
+      "batch_root": "f88c9c4afab780f0c65ce23a18c3ae5c370bc59348b75b1b8f1f794ebcc133e9",
+      "reference_block_number": 25443023,
+      "batch_header_hash": "94380a5f3e2aa5b1fad75ed385f2335bdbc3b6c4b841ef4c9fa32652aab5139b",
+      "blocks_behind_head": 7,
+      "within_stale_window": true
+    },
+    {
+      "blob_key": "0e493a1433f3d8c60c31c54f8af34d3086cd8faf17525ebb469ccd7408e9e2ca",
+      "batch_root": "a5f3c46304058085ad10bc6645a96159fae8b5e1da56b884e7fefed14cb439e2",
+      "reference_block_number": 25443023,
+      "batch_header_hash": "1a7f539d72244dd41c7d43b2d0bc5d6da5e3ed31c7692fbce2c94a92cb14133a",
+      "blocks_behind_head": 7,
+      "within_stale_window": true
+    }
+  ]
+}
