@@ -31,7 +31,7 @@ cd eigenlayer-middleware-hunt
 forge install
 
 # Overlay hunt tests (or clone this repo into test/hunt)
-git clone https://github.com/tejanadh/eigenda-security-research.git /tmp/eigenda-hunt
+git clone https://github.com/Tejanadh/eigenda-security-research.git /tmp/eigenda-hunt
 cp -r /tmp/eigenda-hunt/test/hunt/* test/hunt/
 cp /tmp/eigenda-hunt/scripts/* scripts/ 2>/dev/null || mkdir -p scripts && cp /tmp/eigenda-hunt/scripts/* scripts/
 
