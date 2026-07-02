@@ -3,7 +3,7 @@
 !.env.example
 cache/
 out/
-lib/
+/lib/
 node_modules/
 __pycache__/
 *.pyc
